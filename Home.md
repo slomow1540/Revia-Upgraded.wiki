@@ -25,6 +25,8 @@ dependency :
 
 - Vanilla Armour Expanded
 
+- Vanilla Weapons Expanded - Heavy Weapons
+
 (reason i use Vannill Expanded stuff cause i think majority of people already use them so....)
 
 notes :
