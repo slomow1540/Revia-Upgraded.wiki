@@ -27,7 +27,7 @@ dependency :
 
 - Vanilla Weapons Expanded - Heavy Weapons
 
-(reason i use Vannill Expanded stuff cause i think majority of people already use them so....)
+(reason i use Vannilla Expanded stuff cause i think majority of people already use them so....)
 
 notes :
-- using rimwar is recomended since getting techprints is fixed with the custom settlements , since rimwar do sent caravan to amke new settlement , so the settlement that could contain the techprints can be raided and gained , in other hand , techprint could be gained through having titles
+- using rimwar is recomended since getting techprints is fixed with the custom settlements , since rimwar do sent caravan to make new settlement , so the settlement that could contain the techprints can be raided and gained , in other hand , techprint could be gained through having titles
