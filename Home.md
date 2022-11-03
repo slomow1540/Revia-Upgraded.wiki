@@ -27,6 +27,8 @@ dependency :
 
 - Vanilla Weapons Expanded - Heavy Weapons
 
+- Vanilla Furniture Expanded - Security
+
 (reason i use Vannilla Expanded stuff cause i think majority of people already use them so....)
 
 notes :
